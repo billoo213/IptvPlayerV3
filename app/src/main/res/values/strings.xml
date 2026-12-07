@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Premium IPTV</string>
+    <string name="mes_playlists">Mes playlists</string>
+    <string name="ajouter_playlist">Ajouter une playlist</string>
+    <string name="television_direct">Télévision en direct</string>
+    <string name="films">Films</string>
+    <string name="series">Séries</string>
+    <string name="historique">Historique</string>
+    <string name="favoris">Favoris</string>
+    <string name="catchup">Catch-up</string>
+    <string name="multi_ecran">Multi-écran</string>
+    <string name="lecteurs_externes">Lecteurs externes</string>
+    <string name="radio">Radio</string>
+    <string name="parametres">Paramètres</string>
+    <string name="add_api_codes">Add API Codes (Xtream)</string>
+    <string name="charger_m3u">Charger depuis l\'URL M3U</string>
+    <string name="sauvegarde_restauration">Sauvegarde/Restauration</string>
+    <string name="nom">Nom</string>
+    <string name="nom_utilisateur">Nom d\'utilisateur</string>
+    <string name="mot_de_passe">Mot de passe</string>
+    <string name="url_hote">URL de l\'hôte</string>
+    <string name="m3u_url">M3U URL</string>
+    <string name="ajouter">Ajouter une playlist</string>
+    <string name="optionnel">Optionnel</string>
+    <string name="rechercher">Rechercher</string>
+    <string name="all">All</string>
+    <string name="continue_watching">Continue Watching</string>
+    <string name="recently_added">Recently Added</string>
+    <string name="favorite">Favorite</string>
+    <string name="informations_compte">Informations sur le compte</string>
+    <string name="statut_compte">Statut du compte</string>
+    <string name="date_expiration">Date d\'expiration</string>
+    <string name="actualiser">Actualiser</string>
+    <string name="retour">Retour</string>
+    <string name="forcer_mise_a_jour">Forcer la mise à jour</string>
+    <string name="actualiser_epg">Actualiser l\'EPG</string>
+    <string name="aucune_playlist">Aucune playlist. Ajoutez-en une pour commencer.</string>
+    <string name="erreur_connexion">Erreur de connexion. Vérifiez vos identifiants.</string>
+    <string name="chargement">Chargement…</string>
+</resources>
